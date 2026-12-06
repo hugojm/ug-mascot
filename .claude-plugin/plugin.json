@@ -1,0 +1,10 @@
+{
+  "name": "ug-mascot",
+  "version": "1.0.0",
+  "description": "Design a pixel-art mascot for your tech user group and generate merch-ready files: poses, avatar, die-cut stickers, an A4 sticker sheet, Sticker Mule uploads and a 300 dpi t-shirt print.",
+  "author": { "name": "hugojm", "url": "https://github.com/hugojm" },
+  "homepage": "https://github.com/hugojm/ug-mascot",
+  "repository": "https://github.com/hugojm/ug-mascot",
+  "license": "MIT",
+  "keywords": ["mascot", "pixel-art", "user-group", "community", "stickers", "merch", "aws"]
+}

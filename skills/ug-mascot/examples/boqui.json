@@ -1,0 +1,381 @@
+{
+ "name": "Boqui",
+ "slug": "boqui",
+ "tagline": "The fish that swims in the cloud, not in the sea.",
+ "community": "AWS User Group Málaga",
+ "ink": "#232F3E",
+ "sheet_title": "BOQUI · AWS UG MÁLAGA",
+ "palette": {
+  "K": "#0F1620",
+  "B": "#232F3E",
+  "S": "#C9D4DF",
+  "W": "#F4F7FA",
+  "E": "#0F1620",
+  "H": "#FFFFFF",
+  "P": "#F08C8C",
+  "O": "#9CC3E0",
+  "w": "#FFFFFF",
+  "L": "#E3F0FA",
+  "R": "#E5484D",
+  "Y": "#FFC24D",
+  "U": "#FF9900",
+  "A": "#9883FD",
+  "N": "#18212D",
+  "G": "#8FA1B6"
+ },
+ "sprites": {
+  "base": [
+   ".....KKKKKKKK.......",
+   "...KKBBBBBBBBKK...KK",
+   "..KBBBBBBBBBBBBK.KBK",
+   ".KBBHEBBBBBBBBBBKBBK",
+   ".KBBEEBBBBBBBBBBBBK.",
+   "KSSSSSSSSSSSSSSSSK..",
+   "KSPSSSSSSSSSSSSSSBK.",
+   ".KWWWWWWWWWWWWWWBBBK",
+   ".KWWWWWWWWWWWWWK.KBK",
+   "..KKWWWWWWWWWKK...KK",
+   "....KKKKKKKKK......."
+  ],
+  "happy": [
+   ".....KKKKKKKK.......",
+   "...KKBBBBBBBBKK...KK",
+   "..KBBBBBBBBBBBBK.KBK",
+   ".KBBBEBBBBBBBBBBKBBK",
+   ".KBBEBEBBBBBBBBBBBK.",
+   "KSSSSSSSSSSSSSSSSK..",
+   "KSPSSSSSSSSSSSSSSBK.",
+   ".KWWWWWWWWWWWWWWBBBK",
+   ".KWWWWWWWWWWWWWK.KBK",
+   "..KKWWWWWWWWWKK...KK",
+   "....KKKKKKKKK......."
+  ],
+  "sleep": [
+   ".....KKKKKKKK.......",
+   "...KKBBBBBBBBKK...KK",
+   "..KBBBBBBBBBBBBK.KBK",
+   ".KBBBBBBBBBBBBBBKBBK",
+   ".KBBEEEBBBBBBBBBBBK.",
+   "KSSSSSSSSSSSSSSSSK..",
+   "KSPSSSSSSSSSSSSSSBK.",
+   ".KWWWWWWWWWWWWWWBBBK",
+   ".KWWWWWWWWWWWWWK.KBK",
+   "..KKWWWWWWWWWKK...KK",
+   "....KKKKKKKKK......."
+  ],
+  "dizzy": [
+   ".....KKKKKKKK.......",
+   "...KKBBBBBBBBKK...KK",
+   "..KEBEBBBBBBBBBK.KBK",
+   ".KBBEBBBBBBBBBBBKBBK",
+   ".KBEBEBBBBBBBBBBBBK.",
+   "KSSSSSSSSSSSSSSSSK..",
+   "KSPSSSSSSSSSSSSSSBK.",
+   ".KWWWWWWWWWWWWWWBBBK",
+   ".KWWWWWWWWWWWWWK.KBK",
+   "..KKWWWWWWWWWKK...KK",
+   "....KKKKKKKKK......."
+  ],
+  "shades": [
+   ".....KKKKKKKK.......",
+   "...KKBBBBBBBBKK...KK",
+   "..KBBBBBBBBBBBBK.KBK",
+   ".KEHEEEEEBBBBBBBKBBK",
+   ".KBEEBEEBBBBBBBBBBK.",
+   "KSSSSSSSSSSSSSSSSK..",
+   "KSPSSSSSSSSSSSSSSBK.",
+   ".KWWWWWWWWWWWWWWBBBK",
+   ".KWWWWWWWWWWWWWK.KBK",
+   "..KKWWWWWWWWWKK...KK",
+   "....KKKKKKKKK......."
+  ],
+  "cloud": [
+   "......OOOO......OOO.....",
+   "....OOwwwwOO...OwwwO....",
+   "..OOwwwwwwwwOOOwwwwwOO..",
+   ".OwwwwwwwwwwwwwwwwwwwwO.",
+   "OwwwwwwwwwwwwwwwwwwwwwwO",
+   "OLLLLLLLLLLLLLLLLLLLLLLO",
+   ".OOOOOOOOOOOOOOOOOOOOOO."
+  ],
+  "heart": [
+   ".KK.KK.",
+   "KRRKRRK",
+   "KRRRRRK",
+   ".KRRRK.",
+   "..KRK..",
+   "...K..."
+  ],
+  "sun": [
+   "...Y...",
+   ".Y.U.Y.",
+   "..UUU..",
+   "YUUUUUY",
+   "..UUU..",
+   ".Y.U.Y.",
+   "...Y..."
+  ],
+  "bubble": [
+   ".O.",
+   "OwO",
+   ".O."
+  ]
+ },
+ "poses": [
+  "happy",
+  "sleep",
+  "dizzy",
+  "shades"
+ ],
+ "avatar": {
+  "sprite": "base",
+  "background": "#CDE7F8"
+ },
+ "stickers": [
+  {
+   "name": "classic",
+   "title": "Boqui",
+   "layers": [
+    {
+     "sprite": "base",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "sprite": "bubble",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "sprite": "bubble",
+     "x": 1,
+     "y": -3
+    }
+   ]
+  },
+  {
+   "name": "en-la-nube",
+   "title": "Boqui en la nube",
+   "width": 24,
+   "layers": [
+    {
+     "sprite": "base",
+     "x": 2,
+     "y": 0
+    },
+    {
+     "sprite": "cloud",
+     "x": 0,
+     "y": 8
+    },
+    {
+     "text": "EN LA NUBE",
+     "x": "center",
+     "y": 17,
+     "color": "#232F3E"
+    }
+   ]
+  },
+  {
+   "name": "love",
+   "title": "Boqui in love",
+   "layers": [
+    {
+     "sprite": "happy",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "sprite": "heart",
+     "x": 15,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "name": "zzz",
+   "title": "Boqui asleep",
+   "layers": [
+    {
+     "sprite": "sleep",
+     "x": 0,
+     "y": 8
+    },
+    {
+     "text": "Z",
+     "x": 16,
+     "y": 3
+    },
+    {
+     "text": "Z",
+     "x": 20,
+     "y": -2
+    },
+    {
+     "text": "Z",
+     "x": 24,
+     "y": -7
+    }
+   ]
+  },
+  {
+   "name": "500",
+   "title": "Boqui after a 500",
+   "layers": [
+    {
+     "sprite": "dizzy",
+     "x": 0,
+     "y": 7
+    },
+    {
+     "text": "500",
+     "x": 7,
+     "y": 0,
+     "color": "R"
+    }
+   ]
+  },
+  {
+   "name": "costa-del-sol",
+   "title": "Boqui on the Costa del Sol",
+   "layers": [
+    {
+     "sprite": "shades",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "sprite": "sun",
+     "x": 16,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "name": "quillo",
+   "title": "Boqui says ¡Quillo!",
+   "layers": [
+    {
+     "bubble": [
+      [
+       "¡QUILLO!",
+       "#232F3E"
+      ]
+     ],
+     "x": 4,
+     "y": 0,
+     "pad": 3,
+     "line": "K",
+     "tail": "down-left",
+     "tail_x": 12
+    },
+    {
+     "sprite": "happy",
+     "x": 0,
+     "y": 16
+    }
+   ]
+  },
+  {
+   "name": "aws-ug-malaga",
+   "title": "Boqui · AWS User Group Málaga",
+   "width": 26,
+   "layers": [
+    {
+     "sprite": "base",
+     "x": 3,
+     "y": 0
+    },
+    {
+     "text": "AWS UG",
+     "x": "center",
+     "y": 14,
+     "color": "A"
+    },
+    {
+     "text": "MÁLAGA",
+     "x": "center",
+     "y": 23,
+     "color": "#232F3E"
+    }
+   ]
+  }
+ ],
+ "prints": [
+  {
+   "name": "tshirt-back-dark",
+   "title": "Boqui t-shirt back (black shirts)",
+   "width": 110,
+   "width_cm": 28,
+   "dpi": 300,
+   "layers": [
+    {
+     "bubble": [
+      [
+       "QUILLO,",
+       "N"
+      ],
+      [
+       "CÓMO ",
+       "N",
+       "ESCALA",
+       "A"
+      ],
+      [
+       "ESTO, ¿NO?",
+       "N"
+      ]
+     ],
+     "x": 2,
+     "y": 0,
+     "line": "N",
+     "tail": "down-right",
+     "tail_x": 32
+    },
+    {
+     "sprite": "cloud",
+     "x": 62,
+     "y": 3,
+     "scale": 2
+    },
+    {
+     "sprite": "cloud",
+     "x": 2,
+     "y": 46
+    },
+    {
+     "sprite": "base",
+     "x": 42,
+     "y": 34,
+     "scale": 3,
+     "outline": "#FFFFFF"
+    },
+    {
+     "text": "BOQUI HA CAMBIADO",
+     "x": "center",
+     "y": 81,
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "EL ESPETO POR LA NUBE.",
+     "x": "center",
+     "y": 89,
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "SÉ COMO BOQUI",
+     "x": "center",
+     "y": 102,
+     "color": "A",
+     "scale": 2
+    },
+    {
+     "text": "AWS USER GROUP MÁLAGA",
+     "x": "center",
+     "y": 119,
+     "color": "G"
+    }
+   ]
+  }
+ ]
+}

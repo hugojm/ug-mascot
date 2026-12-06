@@ -1,0 +1,15 @@
+{
+  "name": "ug-mascot",
+  "owner": { "name": "hugojm", "url": "https://github.com/hugojm" },
+  "metadata": { "description": "Pixel mascots and merch files for tech user groups, from AWS User Group Málaga." },
+  "plugins": [
+    {
+      "name": "ug-mascot",
+      "source": "./",
+      "description": "Design a pixel-art mascot for your tech user group and generate stickers, a sticker sheet and a t-shirt print.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["mascot", "pixel-art", "user-group", "stickers", "merch"]
+    }
+  ]
+}
